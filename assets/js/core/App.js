@@ -31,7 +31,21 @@ export class App {
     ];
   }
   start() {
-    document.querySelector("#heroSub").textContent = profile.tagline;
+    const heroSub = document.querySelector("#heroSub");
+    const highlightedText = "Seeking an 11-month Co-operative Education (May 2027 – Mar 2028)";
+    const highlightIndex = profile.tagline.indexOf(highlightedText);
+    if (highlightIndex === -1) {
+      heroSub.textContent = profile.tagline;
+    } else {
+      heroSub.append(
+        document.createTextNode(profile.tagline.slice(0, highlightIndex)),
+        Object.assign(document.createElement("strong"), {
+          className: "hero__highlight",
+          textContent: highlightedText,
+        }),
+        document.createTextNode(profile.tagline.slice(highlightIndex + highlightedText.length)),
+      );
+    }
     // one failing section must never blank the whole page
     this.components.forEach(c => { try { c.mount(); } catch (e) { console.error(e); } });
     this.hidden.forEach(id => document.getElementById(id)?.remove());

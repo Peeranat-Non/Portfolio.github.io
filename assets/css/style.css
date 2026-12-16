@@ -48,6 +48,7 @@ a{color:inherit;text-decoration:none}
   background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:calc(100%/12) 96px;background-position:var(--pad) 0}
 .hero__text>*+*{margin-top:28px}
 .hero__sub{max-width:46ch;color:var(--muted)}
+.hero__highlight{padding:0 .2em;border-radius:3px;background:rgba(252,163,17,.24);color:var(--ink);font-weight:600;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .hero__cta{display:flex;gap:14px;flex-wrap:wrap}
 .hero__portrait{width:100%;max-width:420px;justify-self:end}
 .arch{width:100%;border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--ink);background:var(--paper-2)}
