@@ -31,16 +31,14 @@ export const githubConfig = {
 };
 
 export const nav = [
-  { id: "about", label: "About" }, { id: "projects", label: "Projects" },
-  { id: "works", label: "Activities" }, { id: "education", label: "Education" },
+  { id: "education", label: "Education" }, { id: "works", label: "Activities" },
   { id: "certificates", label: "Certs" }, { id: "contact", label: "Contact" },
 ];
 
 export const profile = {
-  tagline: "ชอบเปลี่ยนไอเดียให้เป็นระบบที่ใช้งานได้จริง ใส่ใจทั้งโครงสร้างเบื้องหลังและประสบการณ์ของผู้ใช้งาน",
-  about: "สวัสดีครับผม นายพีรณัฐ อนันต์ธีรทัต นักศึกษาชั้นปีที่ 3 คณะวิทยาศาสตร์ประยุกต์ สาขา Mathematics with Computer Science มีประสบการณ์จากการทำโปรเจกต์ด้าน full-stack web development และ database design โดยให้ความสำคัญกับการพัฒนาทั้ง front-end และ back-end รวมถึง system analysis ซึ่งรวมถึงการจัดทำเอกสาร SRS นอกจากนี้ผมยังมีความเข้าใจในแนวคิดของ LLM และ Retrieval-Augmented Generation (RAG) ผมสนใจเข้าร่วมโครงการสหกิจศึกษาเป็นระยะเวลา 11 เดือน (พฤษภาคม 2570 – เมษายน 2571) ในตำแหน่ง Software Engineer Intern",
+  tagline: "Third-year Mathematics with Computer Science student who builds full-stack web applications with Java (Spring Boot) TypeScript and React (Next.js). Seeking an 11-month Co-op (May 2027 – Mar 2028) to grow through real team projects.",
+  // about: "สวัสดีครับผม นายพีรณัฐ อนันต์ธีรทัต นักศึกษาชั้นปีที่ 3 คณะวิทยาศาสตร์ประยุกต์ สาขา Mathematics with Computer Science มีประสบการณ์จากการทำโปรเจกต์ด้าน full-stack web development และ database design โดยให้ความสำคัญกับการพัฒนาทั้ง front-end และ back-end รวมถึง system analysis ซึ่งรวมถึงการจัดทำเอกสาร SRS นอกจากนี้ผมยังมีความเข้าใจในแนวคิดของ LLM และ Retrieval-Augmented Generation (RAG) ผมสนใจเข้าร่วมโครงการสหกิจศึกษาเป็นระยะเวลา 11 เดือน (พฤษภาคม 2570 – เมษายน 2571) ในตำแหน่ง Software Engineer Intern",
 
-  skills: ["HTML", "CSS", "JavaScript", "Bootstrap", "PHP", "MySQL", "Python", "C#", "C++", "Flutter", "WordPress", "Figma"],
   stats: [[3.9, "GPA ปวช.", 2], [12, "ใบประกาศนียบัตร"], [9, "กิจกรรมและเวิร์กช็อป"], [1, "รางวัลชนะเลิศ"]],
   email: "peeranat.anunt@gmail.com",
   phone: "094-406-2047",
@@ -68,7 +66,6 @@ export const activities = [
 export const education = [
   { years: "2567 — ปัจจุบัน", school: "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ", text: "คณะวิทยาศาสตร์ประยุกต์ สาขา Mathematics with Computer Science · GPAX 3.11" },
   { years: "2563 — 2565", school: "วิทยาลัยเทคโนโลยีสยามบริหารธุรกิจ สะพานใหม่", text: "ประกาศนียบัตรวิชาชีพ สาขาเทคโนโลยีสารสนเทศ · GPA 3.90 · ฝึกงานตำแหน่ง Web Developer (มิ.ย. — ก.ย. 2565)" },
-  { years: "2560 — 2562", school: "โรงเรียนไทยนิยมสงเคราะห์ (มัธยมศึกษา)", text: "มัธยมศึกษาปีที่ 1 — 3 · GPA 3.56" },
 ];
 
 export const certificates = [

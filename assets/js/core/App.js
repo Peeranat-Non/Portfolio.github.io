@@ -2,7 +2,7 @@ import * as content from "../data/content.js";
 import { GitHubService } from "../services/GitHubService.js";
 import { Navbar } from "../components/Navbar.js";
 import { ProjectGallery } from "../components/ProjectGallery.js";
-import { AboutSection, ActivitySection, EducationSection, CertificateSection, ContactSection } from "../components/Section.js";
+import { ActivitySection, EducationSection, CertificateSection, ContactSection } from "../components/Section.js";
 import { ScrollProgress, Parallax, MagneticButtons, CountUp } from "../components/Effects.js";
 import { RevealObserver } from "../components/RevealObserver.js";
 const { profile, nav, activities, education, certificates, githubConfig, fallbackProjects } = content;
@@ -22,7 +22,6 @@ export class App {
     this.reveal = new RevealObserver();
     this.components = [
       new Navbar(nav.filter(n => !this.hidden.has(n.id)), "Peeranat Anunteratat"),
-      new AboutSection(profile),
       ...(this.hidden.has("projects") ? [] : [new ProjectGallery(github, `https://github.com/${githubConfig.username}`, githubConfig.images)]),
       new ActivitySection(activities ?? []),
       new EducationSection(education ?? []),
@@ -32,6 +31,7 @@ export class App {
     ];
   }
   start() {
+    document.querySelector("#heroSub").textContent = profile.tagline;
     // one failing section must never blank the whole page
     this.components.forEach(c => { try { c.mount(); } catch (e) { console.error(e); } });
     this.hidden.forEach(id => document.getElementById(id)?.remove());

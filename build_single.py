@@ -5,7 +5,7 @@ R=os.path.dirname(os.path.abspath(__file__))
 def rd(p): return open(os.path.join(R,p),encoding="utf8").read()
 IMG={}
 for f in glob.glob(R+"/assets/img/**/*.*",recursive=True):
-    if f.endswith(".ico"): continue
+    if f.lower().endswith(".ico") or not f.lower().endswith((".jpg",".jpeg",".png",".webp",".gif",".bmp")): continue
     im=Image.open(f).convert("RGB"); im.thumbnail((1000 if "Certificate" in f or "Activity" in f else 1400,)*2)
     b=io.BytesIO(); im.save(b,"JPEG",quality=70,optimize=True)
     IMG[os.path.relpath(f,R).replace(os.sep,"/")]="data:image/jpeg;base64,"+base64.b64encode(b.getvalue()).decode()

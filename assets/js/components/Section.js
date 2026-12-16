@@ -1,20 +1,6 @@
 import { Component } from "../core/Component.js";
 
 /** Small data-driven sections. Each class fills one part of the page. */
-export class AboutSection extends Component {
-  constructor(profile) { super("#about"); this.p = profile; }
-  render() {
-    document.querySelector("#heroSub").textContent = this.p.tagline;
-    document.querySelector("#aboutLead").textContent = this.p.about;
-    document.querySelector("#facts").innerHTML = this.p.facts.map(([k, v]) => `<dt>${Component.esc(k)}</dt><dd>${Component.esc(v)}</dd>`).join("");
-    document.querySelector("#stats").innerHTML = this.p.stats.map(([n, label, dec = 0]) =>
-      `<div class="stat reveal"><b data-count="${n}" data-dec="${dec}">0</b><span class="label">${Component.esc(label)}</span></div>`).join("");
-    const words = this.p.skills.map(s => `<span>${Component.esc(s)}</span>`).join("");
-    document.querySelector("#marquee").innerHTML = words + words;
-    document.querySelector("#skills").innerHTML = this.p.skills.map(s => `<li>${Component.esc(s)}</li>`).join("");
-  }
-}
-
 export class ActivitySection extends Component {
   constructor(items) { super("#activities"); this.items = items; }
   render() {
@@ -27,9 +13,14 @@ export class ActivitySection extends Component {
 export class EducationSection extends Component {
   constructor(items) { super("#education-list"); this.items = items; }
   render() {
-    this.root.innerHTML = this.items.map(e => `
+    this.root.innerHTML = this.items.map(e => {
+      const [text, internship] = e.text.includes("ฝึกงาน")
+        ? e.text.split(/(?=ฝึกงาน)/)
+        : [e.text, ""];
+      return `
       <li class="reveal"><span class="label">${Component.esc(e.years)}</span>
-        <h3>${Component.esc(e.school)}</h3><p>${Component.esc(e.text)}</p></li>`).join("");
+        <h3>${Component.esc(e.school)}</h3><p>${Component.esc(text)}${internship ? `<span class="timeline__internship">${Component.esc(internship)}</span>` : ""}</p></li>`;
+    }).join("");
   }
 }
 
