@@ -11,7 +11,7 @@
     "url": "https://github.com/Peeranat-Non/Portfolio.github.io",
     "homepage": "https://peeranat-non.github.io/Portfolio.github.io/",
     "stars": 0,
-    "updated": "2026-12-16T15:53:36Z",
+    "updated": "2026-12-16T18:54:53Z",
     "image": "https://opengraph.githubassets.com/1/Peeranat-Non/Portfolio.github.io"
   },
   {
@@ -45,13 +45,7 @@
     "name": "ShabuPOS-System",
     "description": "DBMS - ระบบบริหารจัดการร้านอาหารประเภทชาบูและบุฟเฟต์ ครอบคลุมทั้งการจัดการหน้าร้าน และระบบบัญชีหลังบ้าน",
     "language": "C#",
-    "tools": [
-      "ASP.NET Core",
-      "SQL Server",
-      "Entity Framework Core",
-      "Windows Forms",
-      "Visual Studio 2022"
-    ],
+    "tools": [],
     "url": "https://github.com/Peeranat-Non/ShabuPOS-System",
     "homepage": "",
     "stars": 0,
@@ -76,10 +70,7 @@
     "name": "Mine_Sweeper_Modified",
     "description": "COMP PROG FOR MATH - โปรเจกต์นี้คือเกม Minesweeper ที่เขียนด้วยภาษา C#",
     "language": "C#",
-    "tools": [
-      "visual studio 2022",
-      "Windows Forms"
-    ],
+    "tools": [],
     "url": "https://github.com/Peeranat-Non/Mine_Sweeper_Modified",
     "homepage": "https://mine-sweeper-modified.ai.studio/",
     "stars": 0,
@@ -103,11 +94,8 @@
   {
     "name": "Project-SA-opd-smart-health",
     "description": "System Analysis and Design (SA) - Smart Health Information System - OPD Nuclear Medicine",
-    "language": "Figma",
-    "tools": [
-      "Microsoft Visio",
-      "Word"
-    ],
+    "language": null,
+    "tools": [],
     "url": "https://github.com/Peeranat-Non/Project-SA-opd-smart-health",
     "homepage": "",
     "stars": 0,
@@ -159,10 +147,7 @@
     "name": "Project-IOT-Water-Line",
     "description": "ระบบตรวจวัดระดับน้ำด้วย IoT เพื่อช่วยตรวจสอบปริมาณน้ำในถังแบบ Real-time",
     "language": "C++",
-    "tools": [
-      "LINE Notify",
-      "Arduino IDE"
-    ],
+    "tools": [],
     "url": "https://github.com/Peeranat-Non/Project-IOT-Water-Line",
     "homepage": "",
     "stars": 0,
