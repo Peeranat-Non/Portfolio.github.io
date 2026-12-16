@@ -26,7 +26,10 @@
         <a class="btn btn--ghost" href="#contact">ติดต่อ <span class="btn__dot">→</span></a>
       </div>
     </div>
-    <figure class="arch" data-parallax="-0.06"><img src="assets/img/profile.jpg" alt="Peeranat Anunteratat"></figure>
+    <div class="hero__portrait">
+      <figure class="arch" data-parallax="-0.06"><img src="assets/img/profile.jpg" alt="Peeranat Anunteratat"></figure>
+      <p class="hero__nickname">นนท์</p>
+    </div>
   </section>
 
   <div class="marquee" aria-hidden="true"></div>
@@ -45,7 +48,8 @@
 
   <section class="section" id="works">
     <header class="section__head reveal"><span class="label"></span><h2>Activities</h2></header>
-    <ol class="index" id="activities"></ol>
+    <ol class="activity-grid" id="activities"></ol>
+    <nav class="activity-pagination" id="activityPagination" aria-label="Activities pages"></nav>
   </section>
 
   <section class="section" id="certificates">

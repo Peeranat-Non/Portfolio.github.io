@@ -25,13 +25,13 @@ export const githubConfig = {
   overrides: {
     "LegoShopDB-POS": {
       language: "C#",
-      tools: ["Windows Forms", ".NET", "Entity Framework Core"],
+      tools: ["Windows Forms", ".NET 9.0", "Entity Framework Core", "SQL Server", "iText7", "Guna.UI2","Visual Studio 2022"],
     },
   },    // ชื่อ repo ที่ไม่อยากแสดง
 };
 
 export const nav = [
-  { id: "education", label: "Education" }, { id: "works", label: "Activities" },
+  { id: "education", label: "Education" }, { id: "projects", label: "Projects" }, { id: "works", label: "Activities" },
   { id: "certificates", label: "Certs" }, { id: "contact", label: "Contact" },
 ];
 
@@ -42,7 +42,7 @@ export const profile = {
   stats: [[3.9, "GPA ปวช.", 2], [12, "ใบประกาศนียบัตร"], [9, "กิจกรรมและเวิร์กช็อป"], [1, "รางวัลชนะเลิศ"]],
   email: "peeranat.anunt@gmail.com",
   phone: "094-406-2047",
-  address: "Bangkok 10220, Thailand",
+  address: "Bang Khen, Bangkok 10220, Thailand",
   socials: [
     { label: "GitHub", url: "https://github.com/Peeranat-Non" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/peeranat-anu/" },
@@ -52,6 +52,13 @@ export const profile = {
 };
 
 export const activities = [
+  { title: "Open House 2026", text: "", img: A(14) },
+  { title: "ค่ายจิตอาสา Math Camp 2026", text: "", img: A(13)},
+  { title: "ปฐมนิเทศ,ปรับพื้นฐาน รับน้อง 2026", text: "เป็นเฮดสวัสดิการ สั่งข้าวกล่องดูแลน้องๆ 150 คน", img: A(11) },
+  { title: "Math Game 2026", text: "เป็นเฮดสวัสดิการ สั่งข้าวกล่อง เตรียมสถานที่", img: A(15) },
+  { title: "พิธีพระราชทานปริญญาบัตร 2025", text: "เป็นฝ่ายกองเกียรติยศ ณ ศูนย์นิทรรศการและการประชุมไบเทค", img: A(12) },
+  { title: "Open House 2025", text: "", img: A(16) },
+  { title: "ค่ายอาสาบำเพ็ญประโยชน์ 2025", text: "", img: A(17)},
   { title: "Infographic Design", text: "รางวัลชนะเลิศอันดับ 1 ระดับ ม.ปลายหรือเทียบเท่า หัวข้อ บรรเทาทุกข์บำรุงสุขแก่ราษฎร์", img: A(10) },
   { title: "ToBeIT'67", text: "ค่ายปูพื้นฐานความรู้เบื้องต้นด้านเทคโนโลยีสารสนเทศ", img: A(9) },
   { title: "Huawei Connect 2022", text: "ศึกษาดูงาน Unleash Digital ณ ศูนย์การประชุมแห่งชาติสิริกิติ์", img: A(8) },
@@ -64,7 +71,7 @@ export const activities = [
 ];
 
 export const education = [
-  { years: "2567 — ปัจจุบัน", school: "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ", text: "คณะวิทยาศาสตร์ประยุกต์ สาขา Mathematics with Computer Science · GPAX 3.11" },
+  { years: "2567 — ปัจจุบัน", school: "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ", text: "คณะวิทยาศาสตร์ประยุกต์ สาขา Mathematics with Computer Science · GPAX 3.11", courses: ["System Analysis and Design", "Data Communication and Networking", "Database Programming", "Database Management Systems", "Object-Oriented Programming", "Data Structures for Math", "Algorithms", "Computer Programming"], currentCourses: ["Web Application Programming", "Mathematics for Machine Learning"] },
   { years: "2563 — 2565", school: "วิทยาลัยเทคโนโลยีสยามบริหารธุรกิจ สะพานใหม่", text: "ประกาศนียบัตรวิชาชีพ สาขาเทคโนโลยีสารสนเทศ · GPA 3.90 · ฝึกงานตำแหน่ง Web Developer (มิ.ย. — ก.ย. 2565)" },
 ];
 
