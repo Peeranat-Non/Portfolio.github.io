@@ -1,7 +1,7 @@
 [
   {
     "name": "Portfolio.github.io",
-    "description": null,
+    "description": "เว็บ Portfolio รวมผลงาน Project และกิจกรรม",
     "language": "JavaScript",
     "tools": [
       "CSS",
@@ -11,8 +11,24 @@
     "url": "https://github.com/Peeranat-Non/Portfolio.github.io",
     "homepage": "https://peeranat-non.github.io/Portfolio.github.io/",
     "stars": 0,
-    "updated": "2026-11-22T17:51:01Z",
+    "updated": "2026-12-16T03:26:43Z",
     "image": "https://opengraph.githubassets.com/1/Peeranat-Non/Portfolio.github.io"
+  },
+  {
+    "name": "Nonthaburi-Population-Dashboard",
+    "description": "เว็บแอปสำหรับแสดงข้อมูลประชากรจังหวัดนนทบุรีผ่าน API พัฒนาด้วย Java Spring Boot MVC",
+    "language": "Java",
+    "tools": [
+      "HTML",
+      "CSS",
+      "PowerShell",
+      "Dockerfile"
+    ],
+    "url": "https://github.com/Peeranat-Non/Nonthaburi-Population-Dashboard",
+    "homepage": "https://nonthaburi-population-dashboard.onrender.com/",
+    "stars": 0,
+    "updated": "2026-12-09T22:38:43Z",
+    "image": "https://opengraph.githubassets.com/1/Peeranat-Non/Nonthaburi-Population-Dashboard"
   },
   {
     "name": "LegoShopDB-POS",
@@ -126,17 +142,6 @@
     "stars": 0,
     "updated": "2026-09-02T15:10:23Z",
     "image": "https://opengraph.githubassets.com/1/Peeranat-Non/Sleep-Cycle-Journal-"
-  },
-  {
-    "name": "Project_Group3_Sec3",
-    "description": null,
-    "language": "Java",
-    "tools": [],
-    "url": "https://github.com/Peeranat-Non/Project_Group3_Sec3",
-    "homepage": null,
-    "stars": 0,
-    "updated": "2026-04-04T11:44:58Z",
-    "image": "https://opengraph.githubassets.com/1/Peeranat-Non/Project_Group3_Sec3"
   },
   {
     "name": "Project-IOT-Water-Line",
