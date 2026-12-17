@@ -36,7 +36,7 @@ export const nav = [
 ];
 
 export const profile = {
-  tagline: "Third-year Mathematics with Computer Science student experienced in system analysis, database design and full-stack web development. A team player eager to learn new things and ready to contribute Java, React and TypeScript skills. Seeking an 11-month Co-operative Education (May 2027 – Mar 2028)",
+  tagline: "Third-year student in Mathematics with Computer Science who has completed projects in full-stack development, database design and system analysis. A team player eager to learn new things and ready to contribute Java, C#, React and TypeScript skills. Seeking an 11-month Co-operative Education (May 2027 – Mar 2028)",
   // about: "สวัสดีครับผม นายพีรณัฐ อนันต์ธีรทัต นักศึกษาชั้นปีที่ 3 คณะวิทยาศาสตร์ประยุกต์ สาขา Mathematics with Computer Science มีประสบการณ์จากการทำโปรเจกต์ด้าน full-stack web development และ database design โดยให้ความสำคัญกับการพัฒนาทั้ง front-end และ back-end รวมถึง system analysis ซึ่งรวมถึงการจัดทำเอกสาร SRS นอกจากนี้ผมยังมีความเข้าใจในแนวคิดของ LLM และ Retrieval-Augmented Generation (RAG) ผมสนใจเข้าร่วมโครงการสหกิจศึกษาเป็นระยะเวลา 11 เดือน (พฤษภาคม 2570 – เมษายน 2571) ในตำแหน่ง Software Engineer Intern",
 
   stats: [[3.9, "GPA ปวช.", 2], [12, "ใบประกาศนียบัตร"], [9, "กิจกรรมและเวิร์กช็อป"], [1, "รางวัลชนะเลิศ"]],
