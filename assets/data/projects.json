@@ -11,7 +11,7 @@
     "url": "https://github.com/Peeranat-Non/Portfolio.github.io",
     "homepage": "https://peeranat-non.github.io/Portfolio.github.io/",
     "stars": 0,
-    "updated": "2026-12-17T09:35:00Z",
+    "updated": "2026-12-17T16:32:00Z",
     "image": "https://opengraph.githubassets.com/1/Peeranat-Non/Portfolio.github.io"
   },
   {
@@ -45,12 +45,7 @@
     "name": "ShabuPOS-System",
     "description": "DBMS - ระบบบริหารจัดการร้านอาหารประเภทชาบูและบุฟเฟต์ ครอบคลุมทั้งการจัดการหน้าร้าน และระบบบัญชีหลังบ้าน",
     "language": "C#",
-    "tools": [
-      "ASP.NET Core",
-      "Entity Framework Core",
-      "Windows Forms",
-      "SQL Server"
-    ],
+    "tools": [],
     "url": "https://github.com/Peeranat-Non/ShabuPOS-System",
     "homepage": "",
     "stars": 0,
@@ -62,9 +57,8 @@
     "description": "DBMS - ส่วนหน้าจอผู้ใช้งาน (Frontend) สำหรับลูกค้าสั่งอาหารผ่านเว็บแอปพลิเคชัน พัฒนาด้วย Next.js",
     "language": "TypeScript",
     "tools": [
-      "Tailwind CSS",
-      "JavaScript",
-      "ngrok"
+      "CSS",
+      "JavaScript"
     ],
     "url": "https://github.com/Peeranat-Non/Web-Shabu-Ordering",
     "homepage": "",
@@ -76,10 +70,7 @@
     "name": "Mine_Sweeper_Modified",
     "description": "COMP PROG FOR MATH - โปรเจกต์นี้คือเกม Minesweeper ที่เขียนด้วยภาษา C#",
     "language": "C#",
-    "tools": [
-      "Windows Forms",
-      "Visual Studio 2022"    
-    ],
+    "tools": [],
     "url": "https://github.com/Peeranat-Non/Mine_Sweeper_Modified",
     "homepage": "https://mine-sweeper-modified.ai.studio/",
     "stars": 0,
@@ -103,11 +94,8 @@
   {
     "name": "Project-SA-opd-smart-health",
     "description": "System Analysis and Design (SA) - Smart Health Information System - OPD Nuclear Medicine",
-    "language": "Figma",
-    "tools": [
-      "Visio",
-      "Word"
-    ],
+    "language": null,
+    "tools": [],
     "url": "https://github.com/Peeranat-Non/Project-SA-opd-smart-health",
     "homepage": "",
     "stars": 0,
@@ -133,12 +121,7 @@
     "description": "Data Communication And Networking - พัฒนาแอปพลิเคชันสำหรับติดต่อสื่อสารแบบ Instant Messaging (IM) แบบ Real-time ผ่าน Protocol การสื่อสารข้อมูล",
     "language": "JavaScript",
     "tools": [
-      "HTML",
-      "Tailwind CSS",
-      "Node.js",
-      "Socket.IO",
-      "Express.js",
-      "Render"
+      "HTML"
     ],
     "url": "https://github.com/Peeranat-Non/im-chatapp",
     "homepage": "https://im-chatapp.onrender.com/",
@@ -164,11 +147,7 @@
     "name": "Project-IOT-Water-Line",
     "description": "ระบบตรวจวัดระดับน้ำด้วย IoT เพื่อช่วยตรวจสอบปริมาณน้ำในถังแบบ Real-time",
     "language": "C++",
-    "tools": [
-      "Arduino",
-      "ESP32",
-      "Water Level Sensor"
-    ],
+    "tools": [],
     "url": "https://github.com/Peeranat-Non/Project-IOT-Water-Line",
     "homepage": "",
     "stars": 0,
