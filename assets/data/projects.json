@@ -1,5 +1,19 @@
 [
   {
+    "name": "resume10291.github.io",
+    "description": "เว็บไซต์ CV/Resume ส่วนตัว",
+    "language": "JavaScript",
+    "tools": [
+      "CSS",
+      "HTML"
+    ],
+    "url": "https://github.com/Peeranat-Non/resume10291.github.io",
+    "homepage": "https://resume10291.vercel.app",
+    "stars": 0,
+    "updated": "2026-12-18T16:19:59Z",
+    "image": "https://opengraph.githubassets.com/1/Peeranat-Non/resume10291.github.io"
+  },
+  {
     "name": "Portfolio.github.io",
     "description": "เว็บ Portfolio รวมผลงาน Project และกิจกรรม",
     "language": "JavaScript",
@@ -11,22 +25,8 @@
     "url": "https://github.com/Peeranat-Non/Portfolio.github.io",
     "homepage": "https://peeranat-non.github.io/Portfolio.github.io/",
     "stars": 0,
-    "updated": "2026-12-18T06:12:45Z",
+    "updated": "2026-12-18T13:37:34Z",
     "image": "https://opengraph.githubassets.com/1/Peeranat-Non/Portfolio.github.io"
-  },
-  {
-    "name": "resume10291.github.io",
-    "description": "เว็บไซต์ CV/Resume ส่วนตัว",
-    "language": "JavaScript",
-    "tools": [
-      "CSS",
-      "HTML"
-    ],
-    "url": "https://github.com/Peeranat-Non/resume10291.github.io",
-    "homepage": "https://resume10291.vercel.app",
-    "stars": 0,
-    "updated": "2026-12-17T16:39:01Z",
-    "image": "https://opengraph.githubassets.com/1/Peeranat-Non/resume10291.github.io"
   },
   {
     "name": "Nonthaburi-Population-Dashboard",
